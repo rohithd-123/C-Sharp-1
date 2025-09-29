@@ -1,0 +1,93 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Rohith Daggubati\\source\\repos\\FindSubstring\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E3BABCD2-F78C-4620-9988-0793D39D6095}|FindSubstring\\FindSubstring.csproj|c:\\users\\rohith daggubati\\source\\repos\\findsubstring\\findsubstring\\substringhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3BABCD2-F78C-4620-9988-0793D39D6095}|FindSubstring\\FindSubstring.csproj|solutionrelative:findsubstring\\substringhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3BABCD2-F78C-4620-9988-0793D39D6095}|FindSubstring\\FindSubstring.csproj|c:\\users\\rohith daggubati\\source\\repos\\findsubstring\\findsubstring\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3BABCD2-F78C-4620-9988-0793D39D6095}|FindSubstring\\FindSubstring.csproj|solutionrelative:findsubstring\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FF61DC6-9821-4963-A10B-84DC3A43C33E}|UnitTesting\\UnitTesting.csproj|c:\\users\\rohith daggubati\\source\\repos\\findsubstring\\unittesting\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FF61DC6-9821-4963-A10B-84DC3A43C33E}|UnitTesting\\UnitTesting.csproj|solutionrelative:unittesting\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\Rohith Daggubati\\source\\repos\\FindSubstring\\UnitTesting\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "UnitTesting\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\Rohith Daggubati\\source\\repos\\FindSubstring\\UnitTesting\\UnitTest1.cs",
+              "RelativeToolTip": "UnitTesting\\UnitTest1.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T11:58:18.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Rohith Daggubati\\source\\repos\\FindSubstring\\FindSubstring\\Program.cs",
+              "RelativeDocumentMoniker": "FindSubstring\\Program.cs",
+              "ToolTip": "C:\\Users\\Rohith Daggubati\\source\\repos\\FindSubstring\\FindSubstring\\Program.cs",
+              "RelativeToolTip": "FindSubstring\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T11:55:32.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SubstringHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Rohith Daggubati\\source\\repos\\FindSubstring\\FindSubstring\\SubstringHelper.cs",
+              "RelativeDocumentMoniker": "FindSubstring\\SubstringHelper.cs",
+              "ToolTip": "C:\\Users\\Rohith Daggubati\\source\\repos\\FindSubstring\\FindSubstring\\SubstringHelper.cs",
+              "RelativeToolTip": "FindSubstring\\SubstringHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwCUAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T11:56:37.344Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

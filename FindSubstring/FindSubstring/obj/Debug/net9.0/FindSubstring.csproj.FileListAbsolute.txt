@@ -1,0 +1,14 @@
+C:\Users\Rohith Daggubati\source\repos\FindSubstring\FindSubstring\bin\Debug\net9.0\FindSubstring.exe
+C:\Users\Rohith Daggubati\source\repos\FindSubstring\FindSubstring\bin\Debug\net9.0\FindSubstring.deps.json
+C:\Users\Rohith Daggubati\source\repos\FindSubstring\FindSubstring\bin\Debug\net9.0\FindSubstring.runtimeconfig.json
+C:\Users\Rohith Daggubati\source\repos\FindSubstring\FindSubstring\bin\Debug\net9.0\FindSubstring.dll
+C:\Users\Rohith Daggubati\source\repos\FindSubstring\FindSubstring\bin\Debug\net9.0\FindSubstring.pdb
+C:\Users\Rohith Daggubati\source\repos\FindSubstring\FindSubstring\obj\Debug\net9.0\FindSubstring.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rohith Daggubati\source\repos\FindSubstring\FindSubstring\obj\Debug\net9.0\FindSubstring.AssemblyInfoInputs.cache
+C:\Users\Rohith Daggubati\source\repos\FindSubstring\FindSubstring\obj\Debug\net9.0\FindSubstring.AssemblyInfo.cs
+C:\Users\Rohith Daggubati\source\repos\FindSubstring\FindSubstring\obj\Debug\net9.0\FindSubstring.csproj.CoreCompileInputs.cache
+C:\Users\Rohith Daggubati\source\repos\FindSubstring\FindSubstring\obj\Debug\net9.0\FindSubstring.dll
+C:\Users\Rohith Daggubati\source\repos\FindSubstring\FindSubstring\obj\Debug\net9.0\refint\FindSubstring.dll
+C:\Users\Rohith Daggubati\source\repos\FindSubstring\FindSubstring\obj\Debug\net9.0\FindSubstring.pdb
+C:\Users\Rohith Daggubati\source\repos\FindSubstring\FindSubstring\obj\Debug\net9.0\FindSubstring.genruntimeconfig.cache
+C:\Users\Rohith Daggubati\source\repos\FindSubstring\FindSubstring\obj\Debug\net9.0\ref\FindSubstring.dll

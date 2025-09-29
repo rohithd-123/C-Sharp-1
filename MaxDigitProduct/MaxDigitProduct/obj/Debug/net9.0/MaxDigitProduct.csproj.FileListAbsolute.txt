@@ -1,0 +1,14 @@
+C:\Users\Rohith Daggubati\source\repos\MaxDigitProduct\MaxDigitProduct\bin\Debug\net9.0\MaxDigitProduct.exe
+C:\Users\Rohith Daggubati\source\repos\MaxDigitProduct\MaxDigitProduct\bin\Debug\net9.0\MaxDigitProduct.deps.json
+C:\Users\Rohith Daggubati\source\repos\MaxDigitProduct\MaxDigitProduct\bin\Debug\net9.0\MaxDigitProduct.runtimeconfig.json
+C:\Users\Rohith Daggubati\source\repos\MaxDigitProduct\MaxDigitProduct\bin\Debug\net9.0\MaxDigitProduct.dll
+C:\Users\Rohith Daggubati\source\repos\MaxDigitProduct\MaxDigitProduct\bin\Debug\net9.0\MaxDigitProduct.pdb
+C:\Users\Rohith Daggubati\source\repos\MaxDigitProduct\MaxDigitProduct\obj\Debug\net9.0\MaxDigitProduct.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rohith Daggubati\source\repos\MaxDigitProduct\MaxDigitProduct\obj\Debug\net9.0\MaxDigitProduct.AssemblyInfoInputs.cache
+C:\Users\Rohith Daggubati\source\repos\MaxDigitProduct\MaxDigitProduct\obj\Debug\net9.0\MaxDigitProduct.AssemblyInfo.cs
+C:\Users\Rohith Daggubati\source\repos\MaxDigitProduct\MaxDigitProduct\obj\Debug\net9.0\MaxDigitProduct.csproj.CoreCompileInputs.cache
+C:\Users\Rohith Daggubati\source\repos\MaxDigitProduct\MaxDigitProduct\obj\Debug\net9.0\MaxDigitProduct.dll
+C:\Users\Rohith Daggubati\source\repos\MaxDigitProduct\MaxDigitProduct\obj\Debug\net9.0\refint\MaxDigitProduct.dll
+C:\Users\Rohith Daggubati\source\repos\MaxDigitProduct\MaxDigitProduct\obj\Debug\net9.0\MaxDigitProduct.pdb
+C:\Users\Rohith Daggubati\source\repos\MaxDigitProduct\MaxDigitProduct\obj\Debug\net9.0\MaxDigitProduct.genruntimeconfig.cache
+C:\Users\Rohith Daggubati\source\repos\MaxDigitProduct\MaxDigitProduct\obj\Debug\net9.0\ref\MaxDigitProduct.dll

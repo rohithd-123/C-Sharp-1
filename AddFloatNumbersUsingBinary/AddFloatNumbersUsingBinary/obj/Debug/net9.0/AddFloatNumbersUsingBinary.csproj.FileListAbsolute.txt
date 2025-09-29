@@ -1,0 +1,14 @@
+C:\Users\Rohith Daggubati\source\repos\AddFloatNumbersUsingBinary\AddFloatNumbersUsingBinary\bin\Debug\net9.0\AddFloatNumbersUsingBinary.exe
+C:\Users\Rohith Daggubati\source\repos\AddFloatNumbersUsingBinary\AddFloatNumbersUsingBinary\bin\Debug\net9.0\AddFloatNumbersUsingBinary.deps.json
+C:\Users\Rohith Daggubati\source\repos\AddFloatNumbersUsingBinary\AddFloatNumbersUsingBinary\bin\Debug\net9.0\AddFloatNumbersUsingBinary.runtimeconfig.json
+C:\Users\Rohith Daggubati\source\repos\AddFloatNumbersUsingBinary\AddFloatNumbersUsingBinary\bin\Debug\net9.0\AddFloatNumbersUsingBinary.dll
+C:\Users\Rohith Daggubati\source\repos\AddFloatNumbersUsingBinary\AddFloatNumbersUsingBinary\bin\Debug\net9.0\AddFloatNumbersUsingBinary.pdb
+C:\Users\Rohith Daggubati\source\repos\AddFloatNumbersUsingBinary\AddFloatNumbersUsingBinary\obj\Debug\net9.0\AddFloatNumbersUsingBinary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rohith Daggubati\source\repos\AddFloatNumbersUsingBinary\AddFloatNumbersUsingBinary\obj\Debug\net9.0\AddFloatNumbersUsingBinary.AssemblyInfoInputs.cache
+C:\Users\Rohith Daggubati\source\repos\AddFloatNumbersUsingBinary\AddFloatNumbersUsingBinary\obj\Debug\net9.0\AddFloatNumbersUsingBinary.AssemblyInfo.cs
+C:\Users\Rohith Daggubati\source\repos\AddFloatNumbersUsingBinary\AddFloatNumbersUsingBinary\obj\Debug\net9.0\AddFloatNumbersUsingBinary.csproj.CoreCompileInputs.cache
+C:\Users\Rohith Daggubati\source\repos\AddFloatNumbersUsingBinary\AddFloatNumbersUsingBinary\obj\Debug\net9.0\AddFloatNumbersUsingBinary.dll
+C:\Users\Rohith Daggubati\source\repos\AddFloatNumbersUsingBinary\AddFloatNumbersUsingBinary\obj\Debug\net9.0\refint\AddFloatNumbersUsingBinary.dll
+C:\Users\Rohith Daggubati\source\repos\AddFloatNumbersUsingBinary\AddFloatNumbersUsingBinary\obj\Debug\net9.0\AddFloatNumbersUsingBinary.pdb
+C:\Users\Rohith Daggubati\source\repos\AddFloatNumbersUsingBinary\AddFloatNumbersUsingBinary\obj\Debug\net9.0\AddFloatNumbersUsingBinary.genruntimeconfig.cache
+C:\Users\Rohith Daggubati\source\repos\AddFloatNumbersUsingBinary\AddFloatNumbersUsingBinary\obj\Debug\net9.0\ref\AddFloatNumbersUsingBinary.dll
